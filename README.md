@@ -29,9 +29,9 @@ El sistema procesa datos de ventas, calcula KPIs automáticamente, genera dashbo
 
 #Estructura esperada del archivo
 
-El sistema espera archivos con las siguientes columnas:
+> El sistema espera archivos con las siguientes columnas:
 
-Fecha |	Producto |	Ventas	|   Costo
+> Fecha |	Producto |	Ventas	|   Costo
 
 #KPIs generados automáticamente
 
